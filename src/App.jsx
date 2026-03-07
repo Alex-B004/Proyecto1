@@ -18,7 +18,8 @@ function App() {
         </a>
       </div>
       <h1>Hola mundo</h1>
-      
+      <h1>Hola mundo</h1>
+
       <div className="card">
         <button onClick={() => setCount((count) => count + 1)}>
           count is {count}
@@ -34,4 +35,16 @@ function App() {
   )
 }
 
-export default App
+function sumar(){
+  const numero1 = 1;
+  const numero2 = 2;
+  const suma = numero1 + numero2
+  return(suma)
+}
+
+function imprimir(){
+  //Imprimir la suma de ambos numeros
+  
+}
+
+export default sumar
